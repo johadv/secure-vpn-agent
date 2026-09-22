@@ -16,7 +16,7 @@
 
 - Aloitettu: 2026-06-27
 - Valmis (node-a): 2026-06-27
-- node-a IP: 192.168.64.11, käyttäjätunnus: joni
+- node-a IP: 192.168.64.11, käyttäjätunnus: ****
 - Opin: UTM:n ARM64-VM vaatii arm64-ISO:n (ei amd64); asennus voi kaatua satunnaisesti grub/kernel-paketin kohdalla, mutta toimii uudelleenyrityksellä; UEFI Shell -kiertotie tarpeen jos boot ei löydä ISO:a automaattisesti
 - TODO seuraavaksi: node-b asennus (levytila/RAM loppui Macilta, harkittava pienempää levykokoa VM:lle tai VPS:ää node-b:n tilalle), sitten SSH-avainsiirtymä molemmille, sitten itse WireGuard-tunneli
 
@@ -59,7 +59,7 @@
 - Testattu: 2026-06-28
 - Testi 1: yhteys ilman client-sertifikaattia -> palvelin hylkäsi (TLS alert: certificate required)
 - Testi 2: yhteys CA:n allekirjoittamattomalla, itse luodulla sertifikaatilla -> palvelin hylkäsi (TLS alert: unknown ca)
-- Opin: RequireAndVerifyClientCert tarkistaa kahdessa vaiheessa - ensin ETTÄ sertifikaatti esitetään ylipäätään, sitten KUKA sen on allekirjoittanut. Kahden testin avulla todistettu molemmat suojakerrokset toimivat erikseen. Tämä on konkreettinen, esittelykelpoinen todiste mTLS:n toimivuudesta CV:tä/haastattelua varten.
+- Opin: RequireAndVerifyClientCert tarkistaa kahdessa vaiheessa - ensin ETTÄ sertifikaatti esitetään ylipäätään, sitten KUKA sen on allekirjoittanut. Kahden testin avulla todistettu molemmat suojakerrokset toimivat erikseen.
 
 ## Vaihe 1 — node-b asennettu, molemmat näkevät toisensa
 
